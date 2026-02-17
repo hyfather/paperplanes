@@ -1,4 +1,4 @@
-# paperplanes.js
+# paperairplanes.js
 
 Tiny library for interactive paper-plane SVGs. Hand-rolled SVG path generation â€” no canvas, no WebGL, no runtime dependencies.
 
@@ -12,13 +12,13 @@ Tiny library for interactive paper-plane SVGs. Hand-rolled SVG path generation â
 ## Install
 
 ```
-npm install paperplanes
+npm install paperairplanes
 ```
 
 ## Quick start
 
 ```js
-import { Plane } from "paperplanes";
+import { Plane } from "paperairplanes";
 
 const plane = Plane();
 
@@ -61,7 +61,7 @@ plane.point(x, y)    // fold toward cursor
 <div id="grid"></div>
 
 <script type="module">
-  import { Plane } from "./paperplanes.js";
+  import { Plane } from "./paperairplanes.js";
 
   const cols = Math.round(window.innerWidth / 100);
   const rows = Math.round(window.innerHeight / 100);

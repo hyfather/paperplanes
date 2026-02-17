@@ -1,18 +1,18 @@
 {
-  "name": "paperplanes",
+  "name": "paperairplanes",
   "version": "0.1.0",
   "description": "Tiny library for interactive paper-plane SVGs — hand-rolled SVG paths, zero dependencies, ~1 KB gzipped",
   "type": "module",
-  "main": "paperplanes.js",
-  "module": "paperplanes.js",
+  "main": "paperairplanes.js",
+  "module": "paperairplanes.js",
   "exports": {
     ".": {
-      "import": "./paperplanes.js",
-      "default": "./paperplanes.js"
+      "import": "./paperairplanes.js",
+      "default": "./paperairplanes.js"
     }
   },
   "files": [
-    "paperplanes.js"
+    "paperairplanes.js"
   ],
   "keywords": [
     "svg",
@@ -27,11 +27,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hyfather/paperplanes.git"
+    "url": "git+https://github.com/hyfather/paperairplanes.git"
   },
   "author": "Nikhil Mungel",
   "bugs": {
-    "url": "https://github.com/hyfather/paperplanes/issues"
+    "url": "https://github.com/hyfather/paperairplanes/issues"
   },
-  "homepage": "https://github.com/hyfather/paperplanes#readme"
+  "homepage": "https://github.com/hyfather/paperairplanes#readme"
 }
