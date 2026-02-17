@@ -21,5 +21,17 @@
     "cursor",
     "grid"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hyfather/paperplanes.git"
+  },
+  "author": "Nikhil Mungel",
+  "bugs": {
+    "url": "https://github.com/hyfather/paperplanes/issues"
+  },
+  "homepage": "https://github.com/hyfather/paperplanes#readme"
 }
