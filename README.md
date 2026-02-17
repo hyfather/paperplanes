@@ -3,6 +3,7 @@
 Tiny library for interactive paper-plane SVGs. Hand-rolled SVG path generation — no canvas, no WebGL, no runtime dependencies.
 
 [NPM](https://www.npmjs.com/package/paperairplanes)
+
 [Demo](https://mungel.com/planes)
 
 ## Performance
