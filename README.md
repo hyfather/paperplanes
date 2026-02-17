@@ -2,6 +2,8 @@
 
 Tiny library for interactive paper-plane SVGs. Hand-rolled SVG path generation — no canvas, no WebGL, no runtime dependencies.
 
+[Demo](https://mungel.com/planes)
+
 ## Performance
 
 - **~1 KB gzipped** — single file, single export, zero dependencies
