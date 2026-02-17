@@ -1,0 +1,25 @@
+{
+  "name": "paperplanes",
+  "version": "0.1.0",
+  "description": "Tiny library for interactive paper-plane SVGs — hand-rolled SVG paths, zero dependencies, ~1 KB gzipped",
+  "type": "module",
+  "main": "paperplanes.js",
+  "module": "paperplanes.js",
+  "exports": {
+    ".": {
+      "import": "./paperplanes.js",
+      "default": "./paperplanes.js"
+    }
+  },
+  "files": [
+    "paperplanes.js"
+  ],
+  "keywords": [
+    "svg",
+    "paper-plane",
+    "interactive",
+    "cursor",
+    "grid"
+  ],
+  "license": "MIT"
+}
